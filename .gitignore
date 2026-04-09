@@ -1,0 +1,33 @@
+# Ignore virtual environment
+.venv/
+__pycache__/
+scripts/__pycache__/
+.ruff_cache/
+.mypy_cache/
+.jupyter_cache/
+
+
+# Folders
+akr_3d_map.egg-info/
+documents/
+# data/
+data/raw/
+data/processed/01_processed_wind_data_fogg_akr_burst_list_1995_2004.json
+learning/
+notebooks/
+data_pipeline/
+_freeze/
+frontend/
+# assets/3D_Objects_01/
+
+# Specific files
+01_3Dvisualisation.ipynb
+Folder_structure.md
+01_3D_Visualisation.py
+10_all.py
+/.quarto/
+
+
+data/processed/05_processed_wind_data_residence_time_1995_2004_high_res.parquet
+scripts/README.md
+data/processed/05_processed_wind_data_residence_time_1995_2004_high_res.parquet
